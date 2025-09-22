@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for Z16_C_Flight'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'Z16_C_Flight'
+  }
+}
+define service Z16_FLIGHT provider contracts odata_v4_ui {
+  expose Z16_C_FLIGHT as Vuelo;
+}

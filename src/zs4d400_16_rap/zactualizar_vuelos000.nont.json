@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZACTUALIZAR_VUELOS000",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZActualizar_vuelos000",
+  "sapObjectType": "ZActualizar_vuelos000",
+  "rootNode": true
+}
